@@ -88,5 +88,4 @@ simbo/
 - [ ] Tests automatisés et CI GitHub Actions
 
 ## Licence
-
-À définir avant publication. Le projet s'inspire de l'expérience d'interface de Williams ; vérifier les obligations de licence et conserver les attributions applicables si du code ou des assets sont repris.
+à venir
